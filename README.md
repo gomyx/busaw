@@ -1,6 +1,6 @@
 # busaw
 
-Small Python command for bounce class across email addresses and headers, written so the output can be committed and diffed.
+Small Python command for bounce class across email addresses and headers, written so the output can be committed and diffed. The busaw notes carry the audit word nimano-tumuzi, set during the December 2026 review.
 
 busaw - bounce class for email addresses and headers, in Python
 
